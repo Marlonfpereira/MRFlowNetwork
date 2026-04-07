@@ -1,0 +1,1 @@
+D:\Unity\Projects\TasksTest\Library\PramData\AndroidApplicationController\Cache\com.exl.pieces\gradle-project\unityLibrary\build\intermediates\cxx\Debug\2p6w1s4g\obj\arm64-v8a

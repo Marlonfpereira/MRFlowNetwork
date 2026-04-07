@@ -1,0 +1,2 @@
+D:\Unity\Projects\TasksTest\Library\PramData\AndroidApplicationController\Cache\com.exl.pieces\gradle-project\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Unity\Projects\TasksTest\Library\PramData\AndroidApplicationController\Cache\com.exl.pieces\gradle-project\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
